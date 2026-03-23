@@ -1,0 +1,27 @@
+# Core RL
+gymnasium[box2d,atari,accept-rom-license]>=1.2.0
+stable-baselines3[extra]>=2.7.0
+torch>=2.4.0
+ale-py>=0.10.0
+shimmy>=1.0.0
+
+# Experiment tracking & visualization
+wandb>=0.18.0
+tensorboard>=2.18.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Hyperparameter tuning
+optuna>=3.5.0
+
+# Utilities
+numpy>=1.26.0
+pandas>=2.1.0
+pyyaml>=6.0
+imageio>=2.34.0
+pytest>=8.0.0
+
+# Apple Silicon note:
+# - Use device="cpu" for MLP policies (small networks)
+# - Use device="mps" only for CNN policies (Atari, image-based)
+# - Set PYTORCH_ENABLE_MPS_FALLBACK=1 when using MPS

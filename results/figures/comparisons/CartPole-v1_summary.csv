@@ -1,0 +1,4 @@
+Experiment,Mean Reward,Std,95% CI,Median,IQM,Seeds,Episodes
+cartpole_ppo,437.87,139.91,"[316.99, 558.76]",500.0,500.0,5,500
+cartpole_dqn,359.21,125.66,"[255.77, 462.64]",362.0,369.27,5,500
+cartpole_a2c,499.83,3.11,"[499.51, 500.16]",500.0,500.0,5,500

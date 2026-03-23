@@ -1,0 +1,26 @@
+experiment_name: breakout_a2c
+env_id: ALE/Breakout-v5
+algorithm: A2C
+total_timesteps: 2000000
+n_envs: 8
+seeds: [42, 123, 456]
+device: mps
+
+policy_type: CnnPolicy
+atari_wrapper: true
+frame_stack: 4
+
+hyperparams:
+  learning_rate: 0.0007
+  n_steps: 5
+  gamma: 0.99
+  gae_lambda: 0.95
+  ent_coef: 0.01
+  vf_coef: 0.25
+  max_grad_norm: 0.5
+
+eval_freq: 25000
+n_eval_episodes: 10
+
+use_wandb: true
+wandb_project: rl-portfolio

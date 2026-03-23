@@ -1,0 +1,28 @@
+experiment_name: carracing_ppo
+env_id: CarRacing-v3
+algorithm: PPO
+total_timesteps: 1000000
+n_envs: 4
+seeds: [42, 123, 456]
+device: mps
+
+policy_type: CnnPolicy
+frame_stack: 4
+
+hyperparams:
+  learning_rate: 0.0003
+  n_steps: 512
+  batch_size: 128
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+eval_freq: 10000
+n_eval_episodes: 10
+
+use_wandb: true
+wandb_project: rl-portfolio

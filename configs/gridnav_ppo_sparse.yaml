@@ -1,0 +1,37 @@
+experiment_name: gridnav_ppo_sparse
+env_id: GridNav-v0
+algorithm: PPO
+total_timesteps: 200000
+n_envs: 4
+seeds: [42, 123, 456, 789, 1024]
+device: cpu
+
+policy_type: MlpPolicy
+policy_kwargs:
+  net_arch:
+    pi: [64, 64]
+    vf: [64, 64]
+
+env_kwargs:
+  grid_size: 8
+  n_obstacles: 10
+  max_steps: 200
+  reward_mode: sparse
+
+hyperparams:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+eval_freq: 10000
+n_eval_episodes: 20
+
+use_wandb: true
+wandb_project: rl-portfolio

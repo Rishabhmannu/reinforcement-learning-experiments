@@ -1,0 +1,17 @@
+{
+  "overall_mean": 688.86,
+  "overall_std": 243.76,
+  "ci_95_lower": 680.77,
+  "ci_95_upper": 696.95,
+  "median": 819.43,
+  "iqm": 768.76,
+  "iqr_25": 528.35,
+  "iqr_75": 876.96,
+  "per_seed_means": {
+    "42": 696.49,
+    "123": 682.31,
+    "456": 687.77
+  },
+  "n_episodes_total": 90,
+  "n_seeds": 3
+}

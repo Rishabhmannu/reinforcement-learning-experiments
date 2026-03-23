@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv*/
+.venv/
+env/
+
+# Atari ROMs (download separately)
+ROMS/
+HC ROMS/
+
+# Trained models (large binary files)
+models/
+!models/.gitkeep
+
+# Backup code (original notebook extracts)
+backup_code/
+
+# Raw video recordings (GIFs are committed instead)
+videos/*.mov
+
+# Optuna databases
+results/tuning/*.db
+
+# W&B
+wandb/
+
+# OS files
+.DS_Store
+Thumbs.db
+Icon?
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.zip
+.pytest_cache/
