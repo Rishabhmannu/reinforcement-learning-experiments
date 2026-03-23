@@ -26,6 +26,18 @@ models/
 # Backup code (original notebook extracts)
 backup_code/
 
+# Old tutorial notebooks and training artifacts
+Main Course.ipynb
+Project 1-Breakout.ipynb
+Project 2 - Self Driving.ipynb
+Project 3 - Custom Environment.ipynb
+Training/
+
+# Internal planning and draft docs
+IMPLEMENTATION_PLAN.md
+REVIEW_AND_PLAN.md
+blog_draft.md
+
 # Raw video recordings (GIFs are committed instead)
 videos/*.mov
 
@@ -47,3 +59,4 @@ Icon?
 # Misc
 *.zip
 .pytest_cache/
+amazing-brick-screenshot.png
